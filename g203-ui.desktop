@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=G203 Look
+GenericName=Configurador do mouse
+Comment=Configura o Logitech G203 LIGHTSYNC
+Exec=g203-ui
+Icon=input-mouse
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mouse;logitech;rgb;led;
