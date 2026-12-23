@@ -109,3 +109,7 @@ report layout verified byte-for-byte against the original script.
 The HID protocol implementation is based on
 [smasty/g203-led](https://github.com/smasty/g203-led) by Smasty and TheAquaSheep,
 licensed under the MIT license.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
